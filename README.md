@@ -41,3 +41,16 @@ casmeII-facesleuth-r/
 ├── .gitignore                    # abaikan data/, experiments/, dataset/
 └── README.md
 ```
+
+
+## Starting setup guide
+- Put the casme II dataset (crop) into the dataset folder:
+```bash
+dataset/
+    crop/
+        sub01/
+        sub02/
+        sub03/
+        sub04/
+        ...
+```
