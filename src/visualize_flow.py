@@ -18,7 +18,7 @@ import matplotlib.pyplot as plt
 sys.path.append(str(__import__("pathlib").Path(__file__).resolve().parent))
 import config as C
 
-N_SAMPLES = 4  # berapa sampel ditampilkan
+N_SAMPLES = 10  # berapa sampel ditampilkan
 
 
 def flow_to_color(flow):
