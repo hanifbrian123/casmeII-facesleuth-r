@@ -1,0 +1,2 @@
+## Notes:
+Jangan lihat file/folder yang ada di `/dataset` karena ini rahasia, anda bisa bertanya kepada saya jika memerlukan informasi tertentu atau melihat pola dari kode yang ada untuk mendapatkan informasi yang anda butuhkan
