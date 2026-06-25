@@ -1,0 +1,34 @@
+# Data — jangan pernah commit dataset atau turunannya (besar & ada lisensi)
+dataset/
+data/
+*.npy
+*.xlsx
+
+# Output eksperimen
+experiments/
+*.pth
+*.ckpt
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs & gambar hasil run
+*.log
+runs/
+wandb/
